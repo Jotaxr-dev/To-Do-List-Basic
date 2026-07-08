@@ -68,3 +68,4 @@ npm run dev
 ## Como funciona
 
 Toda a lógica de estado fica no `App.jsx` usando `useState`. As tarefas são armazenadas em um array de objetos com `id`, `text`, `category` e `isCompleted`. Os componentes `Todoform`, `Search` e `Filter` recebem funções e estados via props para atualizar a lista em tempo real.
+# To-Do-List-Basic
